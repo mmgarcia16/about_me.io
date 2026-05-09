@@ -1,0 +1,18 @@
+body {
+    background-color: #001f3f;
+    color: Green;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+ul, ol {
+    list-style-position: inside;
+}
+
+.favfav {
+    color: blue;
+}
+
+.ultrafav {
+    color: pink;
+}
